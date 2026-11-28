@@ -11,7 +11,8 @@ Isaac Sim 5.1 は Ubuntu 24.04 / Python 3.11 ベースで、ROS 2 Jazzy の rclp
 MoveIt など ROS 側のスタックは `ros2` コンテナ (Ubuntu 24.04 + apt の Jazzy) で動き、ホストネットワーク上の DDS で繋がる。
 イメージは `hsr-omniverse-{ros2,isaacsim}:jazzy`。
 
-TMC公開版のhttps://git.hsr.io/tmc/hsr-omniverseを元にアップデートしたものになります．
+TMC公開版の https://git.hsr.io/tmc/hsr-omniverse を元にアップデートしたものになります．
+
 ---
 
 ## クイックスタート (ROS 2 Jazzy + Isaac Sim 5.1)
