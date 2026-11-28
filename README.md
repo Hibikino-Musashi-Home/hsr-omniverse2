@@ -2,7 +2,7 @@
 
 NVIDIA Omniverse / Isaac Sim 上で HSR を扱うためのリポジトリ。
 
-> **Note:** **ROS 2 Jazzy + Isaac Sim 5.1** (CUDA 12.8 世代のドライバ向け)。Humble 構成と ROS1 (noetic) 構成は削除済み (Jazzy 専用)。
+> **Note:** **ROS 2 Jazzy + Isaac Sim 5.1** (CUDA 12.8 世代のドライバ向け)。Jazzy 専用。
 
 Isaac Sim 5.1 は Ubuntu 24.04 / Python 3.11 ベースで、ROS 2 Jazzy の rclpy を**同梱**している。
 このリポジトリは apt で ROS を入れず、同梱の rclpy と、同梱に無いメッセージ
@@ -11,6 +11,7 @@ Isaac Sim 5.1 は Ubuntu 24.04 / Python 3.11 ベースで、ROS 2 Jazzy の rclp
 MoveIt など ROS 側のスタックは `ros2` コンテナ (Ubuntu 24.04 + apt の Jazzy) で動き、ホストネットワーク上の DDS で繋がる。
 イメージは `hsr-omniverse-{ros2,isaacsim}:jazzy`。
 
+TMC公開版のhttps://git.hsr.io/tmc/hsr-omniverseを元にアップデートしたものになります．
 ---
 
 ## クイックスタート (ROS 2 Jazzy + Isaac Sim 5.1)
